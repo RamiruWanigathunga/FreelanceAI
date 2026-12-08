@@ -1,0 +1,8 @@
+.env
+.git
+.claude
+docs
+database
+styles
+tailwindcss
+*.txt
